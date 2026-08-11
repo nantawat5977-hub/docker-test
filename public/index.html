@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แผนกเทคโนโลยีสารสนเทศ - วิทยาลัยอาชีวนครศรีธรรมราช</title>
+    <meta name="description"
+        content="แผนกเทคโนโลยีสารสนเทศ วิทยาลัยอาชีวนครศรีธรรมราช แหล่งเรียนรู้ด้านการพัฒนาซอฟต์แวร์ เครือข่าย คลาวด์ และไอที">
+
+    <!-- Google Fonts: Prompt & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Prompt:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Dynamic Canvas Particle Network Background -->
+    <canvas id="bgCanvas"></canvas>
+
+    <!-- Ambient Background Glow Effects -->
+    <div class="ambient-glow ambient-1"></div>
+    <div class="ambient-glow ambient-2"></div>
+
+    <!-- Header Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="brand-logo">
+                <div class="brand-icon">
+                    <span>💻</span>
+                </div>
+                <span>IT <span class="gradient-text">NVC</span></span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-target="home">⚡ หน้าแรกแผนก IT</a></li>
+                <li><a href="#about" class="nav-link" data-target="about">👤 เกี่ยวกับฉัน</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" title="สลับ Dark/Light Mode">🌙</button>
+                <a href="#about" class="btn-primary nav-link" data-target="about">
+                    <span>เกี่ยวกับผู้พัฒนา</span>
+                    <i data-lucide="user"></i>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Wrapper -->
+    <main class="main-wrapper">
+
+        <!-- ===================================================================
+             PAGE 1: หน้าแรก (เฉพาะแผนกเทคโนโลยีสารสนเทศ วิทยาลัยอาชีวนครศรีธรรมราช)
+             =================================================================== -->
+        <section id="home" class="page-section active">
+
+            <!-- Hero Banner Section (Centered & Streamlined) -->
+            <div style="text-align:center; max-width:860px; margin:20px auto 50px auto; padding:20px 0;">
+                <div class="badge-tag" style="margin-bottom:20px;">
+                    <i data-lucide="graduation-cap"></i> แผนกเทคโนโลยีสารสนเทศ | วิทยาลัยอาชีวนครศรีธรรมราช
+                </div>
+
+                <h1
+                    style="font-size:3rem; font-weight:800; color:var(--text-heading); line-height:1.2; margin-bottom:20px;">
+                    แผนกเทคโนโลยีสารสนเทศ<br>
+                    <span class="gradient-text">วิทยาลัยอาชีวนครศรีธรรมราช</span>
+                </h1>
+
+                <p
+                    style="font-size:1.15rem; color:var(--text-body); line-height:1.7; margin-bottom:32px; max-width:760px; margin-left:auto; margin-right:auto;">
+                    มุ่งเน้นการจัดการเรียนการสอนทักษะวิชาชีพไอทีที่ทันสมัย สร้างนักพัฒนาซอฟต์แวร์
+                    ผู้เชี่ยวชาญระบบเครือข่าย คลาวด์ และเทคโนโลยีสารสนเทศระดับมืออาชีพ พร้อมตอบโจทย์อุตสาหกรรมยุคดิจิทัล
+                </p>
+
+                <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin-bottom:32px;">
+                    <a href="#courses" class="btn-primary"
+                        onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'}); return false;">
+                        <i data-lucide="book-open"></i> ดูหลักสูตรที่เปิดสอน
+                    </a>
+                    <a href="#about" class="btn-outline nav-link" data-target="about">
+                        <i data-lucide="user"></i> ข้อมูลผู้พัฒนา (เกี่ยวกับฉัน)
+                    </a>
+                </div>
+
+                <div class="hero-status-bar" style="justify-content:center;">
+                    <div class="status-item">
+                        <div class="pulse-dot"></div>
+                        <span>สถานะแผนก: <strong style="color:var(--text-heading)">เปิดการเรียนการสอนปกติ (ปีการศึกษา
+                                2569)</strong></span>
+                    </div>
+                    <div class="status-item">
+                        <i data-lucide="shield-check" style="color:var(--accent-cyan)"></i>
+                        <span>มาตรฐานการศึกษาอาชีวศึกษา</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar" style="margin:40px 0 60px 0;">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="100" data-suffix="%">0</div>
+                    <div class="stat-label">มาตรฐานวิชาชีพอาชีวศึกษา</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="5" data-suffix="+">0</div>
+                    <div class="stat-label">ห้องปฏิบัติการคอมพิวเตอร์ &amp; คลาวด์</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="2" data-suffix="">0</div>
+                    <div class="stat-label">หลักสูตรระดับ ปวช. และ ปวส.</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="100" data-suffix="%">0</div>
+                    <div class="stat-label">โอกาสได้งานทำและศึกษาต่อ</div>
+                </div>
+            </div>
+
+            <!-- Department Courses Offered -->
+            <div id="courses" class="section-header" style="margin-top:40px;">
+                <div class="badge-tag">Curriculum &amp; Courses</div>
+                <h2>หลักสูตรที่เปิดสอนในแผนก</h2>
+                <p>แผนกเทคโนโลยีสารสนเทศ วิทยาลัยอาชีวนครศรีธรรมราช เปิดสอน 2 ระดับหลักสูตร</p>
+            </div>
+
+            <div class="grid-3" style="margin-bottom:60px;">
+                <div class="tilt-card" style="grid-column: span 1;">
+                    <div class="card-icon" style="color:var(--accent-cyan); background:rgba(56, 189, 248, 0.1);">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3>หลักสูตร ปวช. เทคโนโลยีสารสนเทศ</h3>
+                    <p>ประกาศนียบัตรวิชาชีพ (3 ปี) - ปูพื้นฐานเทคโนโลยีสารสนเทศ การเขียนโปรแกรมเบื้องต้น ระบบปฏิบัติการ
+                        งานซ่อมบำรุงคอมพิวเตอร์ และระบบเครือข่ายพื้นฐาน</p>
+                    <div class="card-tags">
+                        <span class="tag-pill">ปวช. 3 ปี</span>
+                        <span class="tag-pill">Basic Programming</span>
+                        <span class="tag-pill">Computer Hardware</span>
+                        <span class="tag-pill">Network Basic</span>
+                    </div>
+                </div>
+
+                <div class="tilt-card" style="grid-column: span 2;">
+                    <div class="card-icon" style="color:var(--accent-indigo); background:rgba(99, 102, 241, 0.1);">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <h3>หลักสูตร ปวส. เทคโนโลยีสารสนเทศ</h3>
+                    <p>ประกาศนียบัตรวิชาชีพชั้นสูง (2 ปี) - มุ่งเน้นการพัฒนาซอฟต์แวร์ระดับสูง Full-Stack Web
+                        Development, Cloud Computing, Docker Containerization, ระบบฐานข้อมูล และความปลอดภัยไซเบอร์</p>
+                    <div class="card-tags">
+                        <span class="tag-pill">ปวส. 2 ปี</span>
+                        <span class="tag-pill">Full-Stack Web Development</span>
+                        <span class="tag-pill">Docker &amp; Cloud</span>
+                        <span class="tag-pill">Database System</span>
+                        <span class="tag-pill">Cybersecurity</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Skills & Specializations -->
+            <div class="section-header">
+                <div class="badge-tag">Core Competencies</div>
+                <h2>ทักษะและสาขาความเชี่ยวชาญของแผนก</h2>
+                <p>เน้นการปฏิบัติจริงและการใช้เครื่องมือที่เป็นมาตรฐานอุตสาหกรรมซอฟต์แวร์ระดับสากล</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="tilt-card">
+                    <div class="card-icon">
+                        <i data-lucide="layout"></i>
+                    </div>
+                    <h3>Software &amp; Web Development</h3>
+                    <p>ฝึกฝนการเขียนโค้ดพัฒนาเว็บแอปพลิเคชันด้วย HTML, CSS, JavaScript, Node.js, Express และ RESTful
+                        APIs</p>
+                    <div class="card-tags">
+                        <span class="tag-pill">JavaScript</span>
+                        <span class="tag-pill">Node.js</span>
+                        <span class="tag-pill">HTML/CSS</span>
+                    </div>
+                </div>
+
+                <div class="tilt-card">
+                    <div class="card-icon">
+                        <i data-lucide="server"></i>
+                    </div>
+                    <h3>Network &amp; Cloud Systems</h3>
+                    <p>เรียนรู้การจัดโครงข่าย Cisco Networking, การบริหารระบบ Linux, Docker Containerization และ Cloud
+                        Infrastructure</p>
+                    <div class="card-tags">
+                        <span class="tag-pill">Docker</span>
+                        <span class="tag-pill">Linux Systems</span>
+                        <span class="tag-pill">Cisco Routing</span>
+                    </div>
+                </div>
+
+                <div class="tilt-card">
+                    <div class="card-icon">
+                        <i data-lucide="database"></i>
+                    </div>
+                    <h3>Database Management &amp; Security</h3>
+                    <p>การออกแบบและบริหารจัดการฐานข้อมูลสัมพันธ์ MySQL, MongoDB และการป้องกันความปลอดภัยระบบสารสนเทศ</p>
+                    <div class="card-tags">
+                        <span class="tag-pill">MySQL</span>
+                        <span class="tag-pill">MongoDB</span>
+                        <span class="tag-pill">Cybersecurity</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vision & College Info Section -->
+            <div class="section-header" style="margin-top:70px;">
+                <div class="badge-tag">Vision &amp; Mission</div>
+                <h2>วิสัยทัศน์และพันธกิจของแผนก</h2>
+                <p>วิทยาลัยอาชีวนครศรีธรรมราช (Nakhon Si Thammarat Vocational College)</p>
+            </div>
+
+            <div class="grid-3" style="margin-bottom: 60px;">
+                <div class="tilt-card" style="background:var(--bg-card);">
+                    <div class="card-icon" style="color:var(--accent-cyan)">
+                        <i data-lucide="eye"></i>
+                    </div>
+                    <h3>วิสัยทัศน์ (Vision)</h3>
+                    <p>มุ่งสู่การเป็นศูนย์กลางการจัดการเรียนการสอนเทคโนโลยีสารสนเทศระดับอาชีวศึกษาชั้นนำ
+                        ผลิตกำลังคนที่มีทักษะตรงตามความต้องการอุตสาหกรรมดิจิทัล</p>
+                </div>
+
+                <div class="tilt-card" style="background:var(--bg-card);">
+                    <div class="card-icon" style="color:var(--accent-indigo)">
+                        <i data-lucide="target"></i>
+                    </div>
+                    <h3>พันธกิจ (Mission)</h3>
+                    <p>จัดการเรียนการสอนและการฝึกปฏิบัติการเขียนโค้ด เครือข่าย คลาวด์ อย่างมีคุณภาพ ส่งเสริมคุณธรรม
+                        จริยธรรมวิชาชีพ และจิตสาธารณะแก่ผู้เรียน</p>
+                </div>
+
+                <div class="tilt-card" style="background:var(--bg-card);">
+                    <div class="card-icon" style="color:var(--accent-emerald)">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>เป้าหมาย (Goals)</h3>
+                    <p>ผู้สำเร็จการศึกษาสามารถนำทักษะไอทีไปประกอบอาชีพ เป็นผู้ประกอบการดิจิทัล
+                        หรือเข้าศึกษาต่อในระดับปริญญาตรีได้อย่างมั่นใจ</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ===================================================================
+             PAGE 2: เกี่ยวกับฉัน (ABOUT ME - ข้อมูลส่วนตัวและรูปตัวเอง)
+             =================================================================== -->
+        <section id="about" class="page-section">
+
+            <div class="section-header">
+                <div class="badge-tag"><i data-lucide="user"></i> Personal Profile</div>
+                <h2>เกี่ยวกับฉัน (About Me)</h2>
+                <p>ข้อมูลส่วนตัว ประวัติการศึกษา และความเชี่ยวชาญของผู้พัฒนา</p>
+            </div>
+
+            <!-- Main Profile Section -->
+            <div class="profile-container">
+
+                <!-- Sidebar Profile Card -->
+                <div class="profile-sidebar-card">
+                    <div class="profile-avatar-wrapper">
+                        <img src="profile.jpg" alt="รูปโปรไฟล์ผู้พัฒนา" class="profile-avatar-img">
+                        <div class="online-status-badge">
+                            <span class="pulse-dot" style="width:6px; height:6px;"></span> Online
+                        </div>
+                    </div>
+
+                    <h2 class="profile-name">นายเทคโนโลยี สารสนเทศ</h2>
+                    <p class="profile-role">นักพัฒนาซอฟต์แวร์ &amp; นักศึกษาแผนก IT</p>
+
+                    <div class="profile-location">
+                        <i data-lucide="map-pin" style="width:16px; color:var(--accent-cyan);"></i>
+                        <span>วิทยาลัยอาชีวนครศรีธรรมราช</span>
+                    </div>
+
+                    <div style="display:flex; justify-content:center; gap:12px; margin-top:20px; flex-wrap:wrap;">
+                        <span class="tag-pill"
+                            style="color:var(--accent-cyan); border-color:var(--accent-cyan)">Full-Stack Dev</span>
+                        <span class="tag-pill"
+                            style="color:var(--accent-indigo); border-color:var(--accent-indigo)">Docker &amp;
+                            Cloud</span>
+                        <span class="tag-pill"
+                            style="color:var(--accent-emerald); border-color:var(--accent-emerald)">IT NVK</span>
+                    </div>
+                </div>
+
+                <!-- Info Grid Section -->
+                <div class="profile-info-grid">
+
+                    <!-- 1. ข้อมูลส่วนตัว (Personal Info) -->
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <i data-lucide="user-check" style="color:var(--accent-cyan);"></i>
+                            <h3>ข้อมูลส่วนตัว (Personal Info)</h3>
+                        </div>
+                        <div class="info-list-group">
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="smile" style="width:16px;"></i>
+                                    ชื่อ-นามสกุล:</span>
+                                <span class="info-value">นายเทคโนโลยี สารสนเทศ</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="credit-card" style="width:16px;"></i>
+                                    รหัสนักศึกษา:</span>
+                                <span class="info-value">673090100XX</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="graduation-cap" style="width:16px;"></i>
+                                    แผนกวิชา:</span>
+                                <span class="info-value">เทคโนโลยีสารสนเทศ (IT)</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="building" style="width:16px;"></i>
+                                    สถานศึกษา:</span>
+                                <span class="info-value">วิทยาลัยอาชีวนครศรีธรรมราช</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="mail" style="width:16px;"></i>
+                                    อีเมลติดต่อ:</span>
+                                <span class="info-value">developer@it-nvk.ac.th</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="phone" style="width:16px;"></i>
+                                    เบอร์โทรศัพท์:</span>
+                                <span class="info-value">081-234-5678</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. ประวัติการศึกษา (Education Profile) -->
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <i data-lucide="book-open" style="color:var(--accent-indigo);"></i>
+                            <h3>ประวัติการศึกษา (Education Profile)</h3>
+                        </div>
+                        <div class="info-list-group">
+                            <div class="info-item" style="flex-direction:column; align-items:flex-start; gap:4px;">
+                                <div style="display:flex; justify-content:space-between; width:100%;">
+                                    <span class="info-value"
+                                        style="color:var(--accent-cyan)">ระดับประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.)</span>
+                                    <span style="font-size:0.8rem; color:var(--text-muted)">กำลังศึกษา</span>
+                                </div>
+                                <span style="font-size:0.88rem; color:var(--text-body)">สาขาวิชาเทคโนโลยีสารสนเทศ |
+                                    วิทยาลัยอาชีวนครศรีธรรมราช</span>
+                            </div>
+
+                            <div class="info-item"
+                                style="flex-direction:column; align-items:flex-start; gap:4px; margin-top:12px; padding-top:12px; border-top:1px dashed var(--border-glass);">
+                                <div style="display:flex; justify-content:space-between; width:100%;">
+                                    <span class="info-value">ระดับประกาศนียบัตรวิชาชีพ (ปวช.)</span>
+                                    <span style="font-size:0.8rem; color:var(--text-muted)">สำเร็จการศึกษา</span>
+                                </div>
+                                <span style="font-size:0.88rem; color:var(--text-body)">สาขาวิชาเทคโนโลยีสารสนเทศ |
+                                    วิทยาลัยอาชีวนครศรีธรรมราช</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. ทักษะทางเทคนิค (Technical Skills) -->
+                    <div class="info-card" style="grid-column: 1 / -1;">
+                        <div class="info-card-header">
+                            <i data-lucide="code" style="color:var(--accent-emerald);"></i>
+                            <h3>ทักษะและความสามารถทางเทคโนโลยี (Technical Skills)</h3>
+                        </div>
+
+                        <div
+                            style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
+                            <div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-bar-label">
+                                        <span>HTML5 / CSS3 / JavaScript (ES6+)</span>
+                                        <span>95%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-fill" style="width: 95%;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="skill-bar-item">
+                                    <div class="skill-bar-label">
+                                        <span>Node.js / Express Web Application</span>
+                                        <span>88%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-fill" style="width: 88%;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="skill-bar-item">
+                                    <div class="skill-bar-label">
+                                        <span>Database System (MySQL &amp; MongoDB)</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-fill" style="width: 85%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="skill-bar-item">
+                                    <div class="skill-bar-label">
+                                        <span>Docker Container &amp; Microservices</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-fill" style="width: 90%;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="skill-bar-item">
+                                    <div class="skill-bar-label">
+                                        <span>Linux Server Administration &amp; CLI</span>
+                                        <span>82%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-fill" style="width: 82%;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="skill-bar-item">
+                                    <div class="skill-bar-label">
+                                        <span>Git / GitHub Version Control</span>
+                                        <span>92%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-fill" style="width: 92%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Direct Contact Section -->
+            <div class="section-header" style="margin-top:70px;">
+                <div class="badge-tag">Get in Touch</div>
+                <h2>ส่งข้อความติดต่อผู้พัฒนาส่วนตัว</h2>
+                <p>ยินดีแลกเปลี่ยนความคิดเห็น ปรึกษาพัฒนาซอฟต์แวร์ หรือร่วมงานในโครงการต่างๆ</p>
+            </div>
+
+            <div class="contact-container" style="max-width:900px; margin:0 auto;">
+                <div>
+                    <h3 style="color:var(--text-heading); font-size:1.4rem; margin-bottom:16px;">ช่องทางการติดต่อส่วนตัว
+                    </h3>
+                    <p style="margin-bottom:24px; color:var(--text-body);">สามารถส่งข้อความถึงผมได้โดยตรงผ่านแบบฟอร์มนี้
+                        หรือติดต่อทางช่องทางด้านล่าง</p>
+
+                    <div style="display:flex; flex-direction:column; gap:16px;">
+                        <div style="display:flex; align-items:center; gap:12px;">
+                            <i data-lucide="building" style="color:var(--accent-cyan)"></i>
+                            <span>แผนกเทคโนโลยีสารสนเทศ วิทยาลัยอาชีวนครศรีธรรมราช</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:12px;">
+                            <i data-lucide="phone" style="color:var(--accent-cyan)"></i>
+                            <span>081-234-5678</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:12px;">
+                            <i data-lucide="mail" style="color:var(--accent-cyan)"></i>
+                            <span>developer@it-nvk.ac.th</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label>ชื่อผู้ติดต่อ *</label>
+                        <input type="text" class="form-input" placeholder="เช่น คุณสมชาย" required>
+                    </div>
+                    <div class="form-group">
+                        <label>อีเมลผู้ติดต่อ *</label>
+                        <input type="email" class="form-input" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>ข้อความ / รายละเอียดที่ต้องการติดต่อ</label>
+                        <textarea class="form-input" placeholder="พิมพ์ข้อความที่นี่..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">
+                        <i data-lucide="send"></i> ส่งข้อความถึงผู้พัฒนา
+                    </button>
+                </form>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div
+            style="max-width:1280px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;">
+            <div style="display:flex; align-items:center; gap:10px;">
+                <span>💻 <strong>แผนกเทคโนโลยีสารสนเทศ</strong></span>
+                <span>- วิทยาลัยอาชีวนครศรีธรรมราช</span>
+            </div>
+            <div>
+                &copy; 2026 IT Department, Nakhon Si Thammarat Vocational College. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+    <script>
+        // Render Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
